@@ -16,5 +16,8 @@ https://www.amazon.com/s?k=michael+bazzell+open+source+intelligence+9th+edition&
 6. Extreme Privacy: What It Takes to Disappear  Michael Bazzell
 https://www.amazon.com/s?k=michael+bazzell+open+source+intelligence+9th+edition&crid=2AO9MBWX95UIE&sprefix=michael+bazzell+%2Caps%2C211&ref=nb_sb_ss_ts-doa-p_3_16 
 
+7. Data and Goliath: The Hidden Battles to Capture Your Data and Control Your World  Bruce Schneier
+https://www.amazon.com/Data-and-Goliath-Bruce-Schneier-audiobook/dp/B00UTY4XUU/ref=sr_1_2?crid=3QFVJL6VENXPC&keywords=bruce+schneider+security&qid=1670085070&sprefix=bruce+schneider+security%2Caps%2C127&sr=8-2
+
 
 
