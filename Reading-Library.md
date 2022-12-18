@@ -31,3 +31,5 @@ https://www.amazon.com/Thinking-in-Bets-Annie-Duke-audiobook/dp/B078SBSBW3/ref=s
 11. The Phoenix Project: [A Novel about IT, DevOps, and Helping Your Business Win - Gene Kim and Kevin Behr
 https://www.amazon.com/s?k=the+phenoix+project&crid=1OXHD5389CVVO&sprefix=the+phenoix+project%2Caps%2C187&ref=nb_sb_noss_2
 
+12.
+
