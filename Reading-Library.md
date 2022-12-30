@@ -28,8 +28,9 @@ https://www.amazon.com/Cybersecurity-Third-Party-Risk-Threat-Hunting/dp/11198095
 10. Thinking in Bets: Making Smarter Decisions When You Do Not Have All the Facts - Annie Duke
 https://www.amazon.com/Thinking-in-Bets-Annie-Duke-audiobook/dp/B078SBSBW3/ref=sr_1_1?crid=KII5KZS29WVV&keywords=thinking+in+bets+annie+duke&qid=1670159879&sprefix=thinking+in+bets%2Caps%2C84&sr=8-1
 
-11. The Phoenix Project: [A Novel about IT, DevOps, and Helping Your Business Win - Gene Kim and Kevin Behr
+11. The Phoenix Project: A Novel about IT, DevOps, and Helping Your Business Win - Gene Kim and Kevin Behr
 https://www.amazon.com/s?k=the+phenoix+project&crid=1OXHD5389CVVO&sprefix=the+phenoix+project%2Caps%2C187&ref=nb_sb_noss_2
 
-12.
+12. Why Privacy Matters - Neil Richards
+https://www.amazon.com/Why-Privacy-Matters-Neil-Richards/dp/0190939044/ref=sr_1_1?keywords=why+privacy+matters&qid=1672401043&sr=8-1
 
